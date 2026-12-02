@@ -340,6 +340,6 @@ repos:
           - requirements-parser>=0.13.0
           - ruamel-yaml>=0.19.1
           - tomlkit>=0.14.0
-          - ty==0.0.110
+          - ty==0.0.111
           - typecheck-runner>=0.2.2; python_version > "3.9"
           - typing-extensions>=4.15.0; python_version < "3.12"

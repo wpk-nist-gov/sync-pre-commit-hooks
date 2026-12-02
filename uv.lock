@@ -682,7 +682,7 @@ wheels = [
 
 [[package]]
 name = "lastversion"
-version = "3.6.19"
+version = "3.6.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
@@ -697,9 +697,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c5/75/a3b2c4f9e9b4b427668ecb0b505e8abfc8291a1f6c0384eced734348ab65/lastversion-3.6.19.tar.gz", hash = "sha256:8150845a944d01b405cee4f9984d0493507e27c4175e1c62a74aa3aa16c437b1", size = 127943, upload-time = "2026-10-03T15:08:16.337Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a4/ba/9ee09f2001b5463dbc953eb550f60b0ec1078e4c72c363248cdc45d5831e/lastversion-3.6.20.tar.gz", hash = "sha256:981d7d55431d19ad68b5cd9c9a6eb6bf2192ee60ec5c758df0aba7a6cadf7854", size = 131707, upload-time = "2026-11-25T17:50:15.054Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/20/19/84bbdf373e13fa565ac4e5d838d126947a765df2b7b1672d3b6bb2dc328b/lastversion-3.6.19-py3-none-any.whl", hash = "sha256:d6c717ba3612432b5ec6c254d03da31dcaa04ff8fcd55dd7d11cd2cd50a61c36", size = 101218, upload-time = "2026-10-03T15:08:15.042Z" },
+    { url = "https://files.pythonhosted.org/packages/f8/02/d01fbdf17832bd88f2314d2f65edc211ca6e3610cf420cf52dacf8035857/lastversion-3.6.20-py3-none-any.whl", hash = "sha256:b05b2581e67a1b8c8f28d0d07791a9b5f1594aae1e9b9cbcd810162de6d467e5", size = 102570, upload-time = "2026-11-25T17:50:13.836Z" },
 ]
 
 [[package]]
