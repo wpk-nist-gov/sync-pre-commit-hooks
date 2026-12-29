@@ -466,13 +466,18 @@ groups = [
 skip-package = true
 style = "requirements"
 
+<<<<<<< before updating
 [tool.uv-locker]
+=======
+[tool.locker]
+pip-compile-config-file = "requirements/uv.toml"
+>>>>>>> after updating
 scripts = [
     "noxfile.py",
     "tools/cog_runner.py",
 ]
 
-[[tool.uv-locker.requirements]]
+[[tool.locker.requirements]]
 path = "requirements/uvx-tools.txt"
 output-file = "requirements/lock/uvx-tools.txt"
 python = "min"
