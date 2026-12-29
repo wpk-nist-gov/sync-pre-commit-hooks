@@ -91,13 +91,8 @@ lint-upgrade: (pre-commit "autoupdate") lint-sync-deps
 # sync dependencies (used primarily with lint-upgrade)
 [group("lint")]
 lint-sync-deps:
-<<<<<<< before updating
-    [[ -f requirements/pre-commit-additional-dependencies.txt ]] && uv run tools/uv_locker.py --upgrade requirements/pre-commit-additional-dependencies.txt || true
-    just lint -v sync-pre-commit-deps fill-pre-commit-hook-deps || true
-=======
     [[ -f requirements/pre-commit-additional-dependencies.txt ]] && uv run tools/locker.py --upgrade requirements/pre-commit-additional-dependencies.txt || true
-    just lint -v sync-pre-commit-deps || true
->>>>>>> after updating
+    just lint -v sync-pre-commit-deps fill-pre-commit-hook-deps || true
     just lint -v sync-uv-build-deps || true
     just lint -v trailing-whitespace prettier || true
 
