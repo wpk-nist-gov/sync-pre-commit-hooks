@@ -682,7 +682,7 @@ wheels = [
 
 [[package]]
 name = "lastversion"
-version = "3.6.20"
+version = "3.6.21"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
@@ -697,9 +697,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a4/ba/9ee09f2001b5463dbc953eb550f60b0ec1078e4c72c363248cdc45d5831e/lastversion-3.6.20.tar.gz", hash = "sha256:981d7d55431d19ad68b5cd9c9a6eb6bf2192ee60ec5c758df0aba7a6cadf7854", size = 131707, upload-time = "2026-11-25T17:50:15.054Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8b/60/2722ed6572f4950e33837609cc915cc9262ea8bb3edcdc6a06442e3381af/lastversion-3.6.21.tar.gz", hash = "sha256:d678b5452d9a1c3a6252267b4ab6005e8c1be49766cc977e8fd7553a45ad56a9", size = 132910, upload-time = "2026-12-24T08:36:02.671Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f8/02/d01fbdf17832bd88f2314d2f65edc211ca6e3610cf420cf52dacf8035857/lastversion-3.6.20-py3-none-any.whl", hash = "sha256:b05b2581e67a1b8c8f28d0d07791a9b5f1594aae1e9b9cbcd810162de6d467e5", size = 102570, upload-time = "2026-11-25T17:50:13.836Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/dc/6954a21b112ee5f759d2a5677cb988a2068ab4fc9870a5a72e04a0a2463f/lastversion-3.6.21-py3-none-any.whl", hash = "sha256:f70ec331c1fd952b1085574aa0507aa0d992c5f8433a11eed08c4be46490857c", size = 102809, upload-time = "2026-12-24T08:36:01.706Z" },
 ]
 
 [[package]]
@@ -1085,7 +1085,7 @@ wheels = [
 
 [[package]]
 name = "nox"
-version = "2026.10.20"
+version = "2026.12.24"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "argcomplete" },
@@ -1098,9 +1098,9 @@ dependencies = [
     { name = "python-discovery" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8c/ae/44b519e4074993256fa713a56d97a9e50e2afe0452e8486eaf41e235171f/nox-2026.10.20.tar.gz", hash = "sha256:5da57c009c3dfdd762c068d9079b17966ec967a9eb02cd8ebcf016a946eaf67f", size = 4085873, upload-time = "2026-10-20T22:07:44.499Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ef/62/3eab5d50998d9b5be6991538c93d7ab16c58555ce750dfb49f4b10302373/nox-2026.12.24.tar.gz", hash = "sha256:814d2dd34c989368ceceaf27d08674e341dbbc5bfdc0835a8b782e51692749ef", size = 4108023, upload-time = "2026-12-25T04:33:16.833Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/5e/91e4a29b20c652283d9dc055400e8259a16a7f957db935f0d9814699a032/nox-2026.10.20-py3-none-any.whl", hash = "sha256:7aff12bb01471f5b087ada34cf0dbe452b02d840593f2e2afecc4bf6e6d6cd3f", size = 99068, upload-time = "2026-10-20T22:07:42.255Z" },
+    { url = "https://files.pythonhosted.org/packages/72/81/71066d0b552c835197eb59142618679c74a337cf369b063de8276c78e716/nox-2026.12.24-py3-none-any.whl", hash = "sha256:83f3ae4d2b0df02dd15a6c58a5cf205b9ec5a4fd5bb481e48b3e862ba5a9e4ae", size = 105103, upload-time = "2026-12-25T04:33:15.538Z" },
 ]
 
 [[package]]
@@ -1586,7 +1586,7 @@ provides-extras = ["complete", "lastversion", "uv"]
 basedpyright = [{ name = "basedpyright", specifier = ">=1.40.3" }]
 dev = [
     { name = "mypy", extras = ["faster-cache"], marker = "python_full_version >= '3.14'", specifier = ">=2.5.0" },
-    { name = "nox", marker = "python_full_version >= '3.14'", specifier = ">=2026.10.20" },
+    { name = "nox", marker = "python_full_version >= '3.14'", specifier = ">=2026.12.24" },
     { name = "pylint", marker = "python_full_version >= '3.14'", specifier = ">=4.2.1" },
     { name = "pytest", marker = "python_full_version >= '3.14'", specifier = ">=9.2.0" },
     { name = "pytest-cov", marker = "python_full_version >= '3.14'", specifier = ">=7.1.0" },
@@ -1597,7 +1597,7 @@ dev = [
 ]
 ipython = [{ name = "ipython", marker = "python_full_version >= '3.14'" }]
 mypy = [{ name = "mypy", extras = ["faster-cache"], marker = "python_full_version >= '3.14'", specifier = ">=2.5.0" }]
-nox = [{ name = "nox", marker = "python_full_version >= '3.14'", specifier = ">=2026.10.20" }]
+nox = [{ name = "nox", marker = "python_full_version >= '3.14'", specifier = ">=2026.12.24" }]
 optional-dependencies = [{ name = "sync-pre-commit-hooks", extras = ["lastversion"] }]
 pylint = [{ name = "pylint", specifier = ">=4.2.1" }]
 pytest = [{ name = "pytest", specifier = ">=9.2.0" }]
@@ -1616,7 +1616,7 @@ test-extras = [
     { name = "sync-pre-commit-hooks", extras = ["lastversion"] },
 ]
 type = [
-    { name = "nox", marker = "python_full_version >= '3.14'", specifier = ">=2026.10.20" },
+    { name = "nox", marker = "python_full_version >= '3.14'", specifier = ">=2026.12.24" },
     { name = "pylint", specifier = ">=4.2.1" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "sync-pre-commit-hooks", extras = ["lastversion"] },
